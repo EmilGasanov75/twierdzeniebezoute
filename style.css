@@ -1,0 +1,24 @@
+.wyrazenie {
+    display: flex;
+    flex-direction: row;
+}
+label {
+    margin-left: 5px;
+    margin-right: 5px;
+    font-size: 25px;
+}  
+
+input {
+    width: 50px;
+    height: 40px;
+    font-size: 25px;
+    border:2px solid gray;
+    border-bottom:3px solid black;
+    text-align: right;
+}
+
+.dodaj, .usun, .licz {
+    width:100px;
+    margin-top: 5px;
+    cursor: pointer;
+}
